@@ -1,0 +1,2 @@
+# yuuta-AI
+AIアプリ
